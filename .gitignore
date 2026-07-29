@@ -1,0 +1,20 @@
+# H2 Database files & directories
+data/
+*.mv.db
+*.trace.db
+
+# Build output
+target/
+**/target/
+
+# IDE & Editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# System & Log files
+*.log
+.DS_Store

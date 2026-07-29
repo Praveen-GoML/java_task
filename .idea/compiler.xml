@@ -8,6 +8,7 @@
         <outputRelativeToContentRoot value="true" />
         <module name="phase1" />
         <module name="phase2" />
+        <module name="day2_phase1" />
         <module name="phase3" />
         <module name="phase4" />
       </profile>
@@ -15,6 +16,9 @@
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="day2_phase1" options="-parameters" />
+      <module name="day2_phase1.main" options="-parameters" />
+      <module name="day2_phase1.test" options="-parameters" />
       <module name="phase3" options="-parameters" />
       <module name="phase4" options="-parameters" />
       <module name="phase4.main" options="-parameters" />

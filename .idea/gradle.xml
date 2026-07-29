@@ -2,6 +2,15 @@
 <project version="4">
   <component name="GradleMigrationSettings" migrationVersion="1" />
   <component name="GradleSettings">
-    <option name="linkedExternalProjectsSettings" />
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/day2_phase1" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/day2_phase1" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
   </component>
 </project>
